@@ -1,0 +1,7 @@
+caso,buses,lineas,pares_paralelos,grado_medio,comp_iniciales,buses_criticos,pct_buses_criticos,peor_bus_id,peor_bus_aislados,lineas_criticas,pct_lineas_criticas,peor_linea_u,peor_linea_v,peor_linea_aislados,aristas_mst,factor_redundancia,impedancia_total,impedancia_mst,coincide_tarjan_bfs,coincide_prim_kruskal,tiempo_tarjan_us,tiempo_bfs_buses_us,tiempo_bfs_lineas_us,tiempo_dfs_lineas_us,tiempo_prim_us,tiempo_kruskal_us
+case14,14,20,0,2.8571,1,1,7.1429,7,1,1,5.0000,7,8,1,13,1.5385,4.3291,2.2166,1,1,0.69,9.12,12.41,5.79,1.45,0.79
+case30,30,41,0,2.7333,1,4,13.3333,27,2,3,7.3171,9,11,1,29,1.4138,9.0136,5.3039,1,1,2.46,27.96,22.32,25.46,3.02,1.37
+case118,118,186,7,3.1525,1,9,7.6271,100,10,9,4.8387,8,9,2,117,1.5897,20.5569,8.1603,1,1,3.54,168.50,260.36,251.07,17.68,6.16
+case300,300,411,2,2.7400,1,68,22.6667,37,35,89,21.6545,37,9001,35,299,1.3746,99.9432,78.1665,1,1,8.82,1682.60,1438.80,1349.80,40.69,14.22
+case1354pegase,1354,1991,238,2.9409,1,382,28.2127,8347,50,561,28.1768,8997,9203,10,1353,1.4715,33.3234,16.4232,1,1,43.84,31746.00,41920.95,40161.60,355.51,71.66
+case2869pegase,2869,4582,543,3.1941,1,556,19.3796,8347,50,778,16.9795,8997,9203,10,2868,1.5976,281.4888,37.5749,1,1,91.10,89726.45,147431.55,169712.80,698.74,597.46
